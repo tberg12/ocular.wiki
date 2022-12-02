@@ -1,0 +1,1 @@
+Hi! Would it be possible to turn off the automatic inclusion of "universal punctuation" such as the paragraph mark and the section sign? I'm trying to use Ocular to read characters from historical Census tables, and I actually deliberately *don't* want it to be able to recognize characters as anything other than [0123456789,]. Just a suggestion! Thanks for making this available!
